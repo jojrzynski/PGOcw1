@@ -1,5 +1,7 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Witaj w projekcie!");
-    }
+        System.out.println("Hello World!");
+        System.out.println("Zadanie 3 - nowa funkcjonalność w readme");
 }
+
+```java
